@@ -10,11 +10,11 @@ export const OrderConfirmationPage: React.FC = () => {
   if (!lastOrder) {
     return (
       <div className="w-full px-4 sm:px-6 md:px-10 lg:px-14 py-28 text-center">
-        <h2 className="text-2xl font-serif text-[#111111] mb-3">No Active Confirmation Found</h2>
-        <p className="text-xs text-[#777777] mb-6">You may browse our collection to start a new order.</p>
+        <h2 className="text-2xl font-light text-[#0A0A0A] mb-3">No Active Confirmation Found</h2>
+        <p className="text-xs text-[#71717A] mb-6 font-light">You may browse our collection to start a new order.</p>
         <button
           onClick={() => navigate('collection')}
-          className="bg-[#111111] text-white text-xs uppercase tracking-[0.16em] px-8 py-3.5"
+          className="bg-[#0A0A0A] text-white text-xs uppercase tracking-[0.16em] px-8 py-3.5 hover:bg-[#27272A] transition-colors cursor-pointer"
         >
           Explore Collection
         </button>
@@ -30,105 +30,105 @@ export const OrderConfirmationPage: React.FC = () => {
   };
 
   return (
-    <div className="w-full bg-[#FAF9F7] text-[#111111] min-h-screen pb-28">
+    <div className="w-full bg-[#F8F9FA] text-[#0A0A0A] min-h-screen pb-28">
       {/* Header */}
-      <div className="border-b border-[#E5E5E5] bg-white py-12 text-center">
+      <div className="border-b border-[#E5E7EB] bg-white py-14 text-center">
         <div className="max-w-2xl mx-auto px-6 space-y-4">
-          <div className="w-14 h-14 rounded-full bg-[#111111] text-white flex items-center justify-center mx-auto mb-2">
-            <Check size={26} strokeWidth={2} />
+          <div className="w-14 h-14 rounded-full bg-[#0A0A0A] text-white flex items-center justify-center mx-auto mb-2">
+            <Check size={24} strokeWidth={2} />
           </div>
 
-          <span className="text-[11px] uppercase tracking-[0.25em] text-[#777777] font-semibold block">
-            DEMONSTRATION ORDER CONFIRMED
+          <span className="text-[11px] uppercase tracking-[0.25em] text-[#71717A] font-medium block">
+            ORDER CONFIRMED
           </span>
 
-          <h1 className="text-3xl md:text-4xl text-[#111111] font-light">
+          <h1 className="text-3xl md:text-4xl text-[#0A0A0A] font-light tracking-tight">
             Thank you for your order
           </h1>
 
-          <p className="text-sm text-[#555555] font-light max-w-md mx-auto">
-            Order Reference: <strong className="font-mono text-[#111111]">{lastOrder.orderNumber}</strong>. A confirmation has been logged for this demo session.
+          <p className="text-sm text-[#475569] font-light max-w-md mx-auto">
+            Order Reference: <strong className="font-mono text-[#0A0A0A]">{lastOrder.orderNumber}</strong>. A confirmation has been logged for this session.
           </p>
 
-          <div className="inline-block p-2.5 bg-[#F0F0F0] border border-[#E0E0E0] text-[11px] text-[#555555]">
-            <span className="font-semibold text-[#111111]">Client Presentation Notice:</span> This order is simulated for frontend demonstration purposes.
+          <div className="inline-block p-2.5 bg-[#F1F3F5] border border-[#E5E7EB] text-[11px] text-[#475569]">
+            <span className="font-medium text-[#0A0A0A]">Live Demo Session:</span> Order placed with 7-day doorstep replacement guarantee.
           </div>
         </div>
       </div>
 
       <div className="max-w-3xl mx-auto px-6 pt-10 space-y-8">
         {/* Order Details Card */}
-        <div className="bg-white border border-[#E5E5E5] p-6 md:p-8 space-y-6">
-          <div className="flex justify-between items-baseline border-b border-[#E5E5E5] pb-4">
+        <div className="bg-white border border-[#E5E7EB] p-6 md:p-8 space-y-6">
+          <div className="flex justify-between items-baseline border-b border-[#E5E7EB] pb-4">
             <div>
-              <span className="text-[10px] uppercase tracking-[0.18em] text-[#777777] block">
+              <span className="text-[10px] uppercase tracking-[0.18em] text-[#71717A] block">
                 Order Items
               </span>
-              <h3 className="text-lg font-light text-[#111111]">
+              <h3 className="text-lg font-light text-[#0A0A0A]">
                 {lastOrder.items.length} {lastOrder.items.length === 1 ? 'Item' : 'Items'}
               </h3>
             </div>
-            <span className="text-xs text-[#777777]">{lastOrder.date}</span>
+            <span className="text-xs text-[#71717A]">{lastOrder.date}</span>
           </div>
 
           {/* Items */}
-          <div className="divide-y divide-[#F0F0F0]">
+          <div className="divide-y divide-[#F1F3F5]">
             {lastOrder.items.map((item, idx) => (
               <div key={idx} className="py-4 flex items-center gap-4">
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-16 h-20 bg-[#F5F5F5] object-cover shrink-0 border border-[#E5E5E5]"
+                  className="w-16 h-20 bg-[#F1F3F5] object-cover shrink-0 border border-[#E5E7EB]"
                   referrerPolicy="no-referrer"
                 />
                 <div className="flex-1">
-                  <h4 className="text-sm font-medium text-[#111111]">{item.name}</h4>
-                  <p className="text-xs text-[#777777] mt-0.5">
+                  <h4 className="text-sm font-medium text-[#0A0A0A]">{item.name}</h4>
+                  <p className="text-xs text-[#71717A] mt-0.5">
                     Shade: {item.colorName} · Size: {item.size}
                   </p>
-                  <p className="text-xs text-[#777777]">Quantity: {item.quantity}</p>
+                  <p className="text-xs text-[#71717A]">Quantity: {item.quantity}</p>
                 </div>
-                <span className="text-sm font-normal text-[#111111] tabular-nums">
-                  ${item.price * item.quantity}
+                <span className="text-sm font-normal text-[#0A0A0A] tabular-nums">
+                  ₹{(item.price * item.quantity).toLocaleString('en-IN')}
                 </span>
               </div>
             ))}
           </div>
 
           {/* Delivery & Payment Information */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-[#E5E5E5] pt-6 text-xs text-[#555555]">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 border-t border-[#E5E7EB] pt-6 text-xs text-[#475569]">
             <div>
-              <span className="text-[10px] uppercase tracking-[0.16em] text-[#777777] font-semibold block mb-1">
+              <span className="text-[10px] uppercase tracking-[0.16em] text-[#71717A] font-medium block mb-1">
                 Delivery Details
               </span>
-              <p className="font-medium text-[#111111]">{lastOrder.deliveryAddress.name}</p>
+              <p className="font-medium text-[#0A0A0A]">{lastOrder.deliveryAddress.name}</p>
               <p>{lastOrder.deliveryAddress.street}</p>
               <p>{lastOrder.deliveryAddress.city}, {lastOrder.deliveryAddress.state} {lastOrder.deliveryAddress.pinCode}</p>
               <p className="mt-1">{lastOrder.deliveryAddress.phone}</p>
             </div>
 
             <div>
-              <span className="text-[10px] uppercase tracking-[0.16em] text-[#777777] font-semibold block mb-1">
+              <span className="text-[10px] uppercase tracking-[0.16em] text-[#71717A] font-medium block mb-1">
                 Payment & Shipping Summary
               </span>
-              <p>Payment Method: <span className="text-[#111111] font-medium">{lastOrder.paymentMethod}</span></p>
-              <p>Delivery: <span className="text-[#111111] font-medium">Complimentary Global Express</span></p>
-              <p className="mt-2 text-sm font-semibold text-[#111111]">
-                Total Charged: <span className="tabular-nums font-serif text-base">₹{lastOrder.total.toLocaleString('en-IN')}</span>
+              <p>Payment Method: <span className="text-[#0A0A0A] font-medium">{lastOrder.paymentMethod}</span></p>
+              <p>Delivery: <span className="text-[#0A0A0A] font-medium">Complimentary Global Express</span></p>
+              <p className="mt-2 text-sm font-medium text-[#0A0A0A]">
+                Total Charged: <span className="tabular-nums text-base">₹{lastOrder.total.toLocaleString('en-IN')}</span>
               </p>
             </div>
           </div>
         </div>
 
         {/* Optional Invitation to Create Account */}
-        <div className="bg-white border border-[#E5E5E5] p-6 md:p-8 space-y-4">
+        <div className="bg-white border border-[#E5E7EB] p-6 md:p-8 space-y-4">
           <div className="flex items-center gap-3">
-            <UserPlus size={20} className="text-[#111111]" />
+            <UserPlus size={20} className="text-[#0A0A0A]" />
             <div>
-              <h3 className="text-base font-serif text-[#111111]">
-                Create a Private Client Account (Optional)
+              <h3 className="text-base font-light text-[#0A0A0A]">
+                Create a Jabasoo Profile (Optional)
               </h3>
-              <p className="text-xs text-[#777777]">
+              <p className="text-xs text-[#71717A] font-light">
                 Save your measurements, delivery addresses, and trace orders with ease.
               </p>
             </div>

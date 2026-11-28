@@ -176,7 +176,7 @@ export const SearchPanel: React.FC = () => {
               </div>
             ) : filteredProducts.length === 0 ? (
               <div className="py-16 text-center">
-                <p className="text-sm font-serif text-[#111111] mb-2">
+                <p className="text-sm font-light tracking-tight text-[#0A0A0A] mb-2">
                   No pieces found matching &ldquo;{searchTerm}&rdquo;
                 </p>
                 <p className="text-xs text-[#777777] max-w-xs mx-auto">

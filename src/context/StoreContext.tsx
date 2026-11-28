@@ -97,12 +97,12 @@ const DEFAULT_ORDERS: CustomerOrder[] = [
   {
     id: 'order-demo-1',
     orderNumber: 'JB-88204',
-    date: 'October 18, 2026',
+    date: 'November 02, 2026',
     status: 'Delivered',
-    subtotal: 62500,
+    subtotal: 2598,
     shipping: 0,
-    total: 62500,
-    paymentMethod: 'UPI / NetBanking',
+    total: 2598,
+    paymentMethod: 'UPI (aanya@okaxis)',
     trackingNumber: 'DELHIVERY-9948201',
     deliveryAddress: {
       name: 'Aanya Sharma',
@@ -114,22 +114,22 @@ const DEFAULT_ORDERS: CustomerOrder[] = [
     },
     items: [
       {
-        productId: 'vel-robe-01',
-        name: 'The Cocoon Cashmere Robe',
-        price: 38500,
-        colorName: 'Bone Ivory',
+        productId: 'jab-tee-01',
+        name: 'Heavyweight Boxy Drop-Shoulder Tee',
+        price: 999,
+        colorName: 'Washed Charcoal',
         size: 'M',
         quantity: 1,
-        image: '/src/assets/images/loungewear_hero_morning_1793620652458.jpg'
+        image: '/src/assets/images/indian_oversized_heavy_tee_1794202262499.jpg'
       },
       {
-        productId: 'vel-trouser-02',
-        name: 'Wide-Leg Ribbed Silk Lounge Trouser',
-        price: 24000,
-        colorName: 'Bone Ivory',
+        productId: 'jab-trouser-03',
+        name: 'Everyday Relaxed Twill Casual Trousers',
+        price: 1599,
+        colorName: 'Olive Drab',
         size: 'M',
         quantity: 1,
-        image: '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg'
+        image: '/src/assets/images/indian_relaxed_cotton_trousers_1794202263218.jpg'
       }
     ]
   }

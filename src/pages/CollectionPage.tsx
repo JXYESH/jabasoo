@@ -12,7 +12,7 @@ export const CollectionPage: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>(routeParams.category || 'all');
   const [selectedSizes, setSelectedSizes] = useState<ProductSize[]>([]);
   const [selectedColors, setSelectedColors] = useState<string[]>([]);
-  const [priceRange, setPriceRange] = useState<'all' | 'under-25k' | '25k-35k' | '35k-plus'>('all');
+  const [priceRange, setPriceRange] = useState<'all' | 'under-1200' | '1200-1600' | '1600-plus'>('all');
   const [inStockOnly, setInStockOnly] = useState(false);
   const [sortBy, setSortBy] = useState<'newest' | 'price-asc' | 'price-desc' | 'popularity'>('newest');
 
@@ -33,16 +33,16 @@ export const CollectionPage: React.FC = () => {
       if (selectedCategory !== 'all') {
         if (selectedCategory === 'accessories') {
           if (product.category !== 'accessories') return false;
-        } else if (selectedCategory === 'robes') {
-          if (product.subcategory !== 'robes') return false;
+        } else if (selectedCategory === 'tees') {
+          if (product.subcategory !== 'tees') return false;
+        } else if (selectedCategory === 'hoodies') {
+          if (product.subcategory !== 'hoodies') return false;
         } else if (selectedCategory === 'trousers') {
           if (product.subcategory !== 'trousers') return false;
-        } else if (selectedCategory === 'knitwear') {
-          if (product.subcategory !== 'knitwear') return false;
-        } else if (selectedCategory === 'sleepwear') {
-          if (product.subcategory !== 'sleepwear') return false;
         } else if (selectedCategory === 'sets') {
           if (product.subcategory !== 'sets') return false;
+        } else if (selectedCategory === 'dresses') {
+          if (product.subcategory !== 'dresses') return false;
         }
       }
 
@@ -59,9 +59,9 @@ export const CollectionPage: React.FC = () => {
       }
 
       // Price filter in INR
-      if (priceRange === 'under-25k' && product.price >= 25000) return false;
-      if (priceRange === '25k-35k' && (product.price < 25000 || product.price > 35000)) return false;
-      if (priceRange === '35k-plus' && product.price < 35000) return false;
+      if (priceRange === 'under-1200' && product.price >= 1200) return false;
+      if (priceRange === '1200-1600' && (product.price < 1200 || product.price > 1600)) return false;
+      if (priceRange === '1600-plus' && product.price < 1600) return false;
 
       // In stock
       if (inStockOnly && !product.inStock) return false;
@@ -106,25 +106,25 @@ export const CollectionPage: React.FC = () => {
       {/* Editorial Banner */}
       <div className="relative w-full h-[280px] md:h-[380px] bg-[#F1F3F5] overflow-hidden">
         <img
-          src="/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg"
-          alt="Collection Lookbook"
+          src="/src/assets/images/hero_indian_lounge_campaign_1794201737607.jpg"
+          alt="Indian Casual Loungewear Collection Lookbook"
           className="w-full h-full object-cover object-[center_35%]"
           referrerPolicy="no-referrer"
         />
-        <div className="absolute inset-0 bg-black/35" />
+        <div className="absolute inset-0 bg-black/40" />
         <div className="absolute inset-0 flex flex-col justify-end w-full px-4 sm:px-6 md:px-10 lg:px-14 pb-10 text-white">
           {/* Breadcrumbs */}
           <nav className="text-xs uppercase tracking-[0.16em] text-white/80 mb-3 flex items-center gap-2">
             <button onClick={() => navigate('home')} className="hover:underline">Home</button>
             <span>/</span>
-            <span className="text-white font-medium">Loungewear Collection</span>
+            <span className="text-white font-medium">Indian Loungewear Collection</span>
           </nav>
 
           <h1 className="text-3xl md:text-5xl font-light text-white">
-            Loungewear Collection
+            Everyday Casual Loungewear
           </h1>
           <p className="text-sm text-white/85 max-w-xl mt-2 font-light">
-            Breathable knitwear, washed silk sleep sets, and cocoon robes for relaxed living.
+            Breathable handloom Khadi kurta sets, Chanderi mulmul co-ords, and Kala cotton trousers for unhurried comfort.
           </p>
         </div>
       </div>
@@ -134,12 +134,11 @@ export const CollectionPage: React.FC = () => {
         <div className="flex items-center gap-2 overflow-x-auto pb-4 border-b border-[#E5E7EB] scrollbar-none text-xs uppercase tracking-[0.14em]">
           {[
             { id: 'all', label: 'All Pieces' },
-            { id: 'robes', label: 'Robes & Kimonos' },
-            { id: 'sets', label: 'Waffle Sets' },
+            { id: 'tees', label: 'Tees' },
+            { id: 'hoodies', label: 'Hoodies & Sweats' },
             { id: 'trousers', label: 'Trousers' },
-            { id: 'knitwear', label: 'Knitwear' },
-            { id: 'sleepwear', label: 'Silk Sleepwear' },
-            { id: 'accessories', label: 'Accessories' },
+            { id: 'sets', label: 'Loungewear Sets' },
+            { id: 'dresses', label: 'Kaftans' },
           ].map((cat) => (
             <button
               key={cat.id}
@@ -249,9 +248,9 @@ export const CollectionPage: React.FC = () => {
                 <div className="space-y-2 text-xs">
                   {[
                     { id: 'all', label: 'All Prices' },
-                    { id: 'under-25k', label: 'Under ₹25,000' },
-                    { id: '25k-35k', label: '₹25,000 – ₹35,000' },
-                    { id: '35k-plus', label: '₹35,000 and above' },
+                    { id: 'under-1200', label: 'Under ₹1,200' },
+                    { id: '1200-1600', label: '₹1,200 – ₹1,600' },
+                    { id: '1600-plus', label: '₹1,600 and above' },
                   ].map((p) => (
                     <label key={p.id} className="flex items-center gap-2.5 cursor-pointer text-[#333333] hover:text-[#111111]">
                       <input
@@ -348,7 +347,7 @@ export const CollectionPage: React.FC = () => {
         <div className="pt-10">
           {filteredProducts.length === 0 ? (
             <div className="py-24 text-center">
-              <h3 className="text-xl font-serif text-[#111111] mb-2">
+              <h3 className="text-xl font-light tracking-tight text-[#0A0A0A] mb-2">
                 No pieces match your selected refinement
               </h3>
               <p className="text-xs text-[#777777] max-w-sm mx-auto mb-6">

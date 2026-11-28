@@ -193,30 +193,45 @@ export const ProductDetailPage: React.FC = () => {
                 </button>
               </div>
 
-              {/* Sizes grid: XS to 6XL */}
-              <div className="grid grid-cols-5 gap-1.5 w-full max-w-sm">
-                {ALL_SIZES.map((size) => {
-                  const isAvailable = product.availableSizes.includes(size);
-                  const isSelected = selectedSize === size;
+              {/* Sizes grid */}
+              {product.availableSizes.length === 1 && product.availableSizes[0] === 'One Size' ? (
+                <div className="w-full max-w-sm">
+                  <button
+                    onClick={() => handleSizeSelect('One Size')}
+                    className={`w-full h-10 text-xs font-medium border transition-all cursor-pointer ${
+                      selectedSize === 'One Size'
+                        ? 'border-[#0A0A0A] bg-[#0A0A0A] text-white'
+                        : 'border-[#E5E7EB] bg-white text-[#0A0A0A] hover:border-[#0A0A0A]'
+                    }`}
+                  >
+                    Universal Fit (One Size)
+                  </button>
+                </div>
+              ) : (
+                <div className="grid grid-cols-5 gap-1.5 w-full max-w-sm">
+                  {ALL_SIZES.map((size) => {
+                    const isAvailable = product.availableSizes.includes(size);
+                    const isSelected = selectedSize === size;
 
-                  return (
-                    <button
-                      key={size}
-                      disabled={!isAvailable}
-                      onClick={() => handleSizeSelect(size)}
-                      className={`h-9 text-xs font-medium border transition-all cursor-pointer ${
-                        !isAvailable
-                          ? 'border-[#E5E7EB] text-[#9CA3AF] bg-[#F9FAFB] cursor-not-allowed line-through'
-                          : isSelected
-                          ? 'border-[#0A0A0A] bg-[#0A0A0A] text-white'
-                          : 'border-[#E5E7EB] bg-white text-[#0A0A0A] hover:border-[#0A0A0A]'
-                      }`}
-                    >
-                      {size}
-                    </button>
-                  );
-                })}
-              </div>
+                    return (
+                      <button
+                        key={size}
+                        disabled={!isAvailable}
+                        onClick={() => handleSizeSelect(size)}
+                        className={`h-9 text-xs font-medium border transition-all cursor-pointer ${
+                          !isAvailable
+                            ? 'border-[#E5E7EB] text-[#9CA3AF] bg-[#F9FAFB] cursor-not-allowed line-through'
+                            : isSelected
+                            ? 'border-[#0A0A0A] bg-[#0A0A0A] text-white'
+                            : 'border-[#E5E7EB] bg-white text-[#0A0A0A] hover:border-[#0A0A0A]'
+                        }`}
+                      >
+                        {size}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
 
               {sizeError && (
                 <div className="flex items-center justify-center gap-2 text-xs text-[#DC2626] pt-0.5">

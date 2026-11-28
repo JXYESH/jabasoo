@@ -18,7 +18,7 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="w-full bg-white text-[#0A0A0A] border-t border-[#E5E7EB]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-8 md:px-14 py-16 md:py-20">
+      <div className="w-full px-4 sm:px-6 md:px-10 lg:px-14 py-16 md:py-20">
         
         {/* Top Grid: Brand & Dispatch */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-14 border-b border-[#E5E7EB]">
@@ -36,8 +36,8 @@ export const Footer: React.FC = () => {
               </span>
             </button>
 
-            <p className="text-xs text-[#71717A] max-w-md leading-relaxed font-light">
-              Fine loungewear cut from single-origin Mongolian cashmere and pure mulberry silk. Handcrafted in limited editions.
+            <p className="text-xs text-[#71717A] max-w-lg leading-relaxed font-light">
+              Everyday Indian casuals &amp; loungewear crafted from breathable cottons, relaxed mulmul, and heavyweight french terry. Designed for effortless daily living.
             </p>
 
             {/* Indian Atelier Details */}

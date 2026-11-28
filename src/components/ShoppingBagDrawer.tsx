@@ -86,32 +86,42 @@ export const ShoppingBagDrawer: React.FC = () => {
             </div>
             <button
               onClick={handleClose}
-              className="p-1.5 text-[#111111] hover:text-[#777777] transition-colors"
+              className="p-1.5 text-[#111111] hover:text-[#777777] transition-colors cursor-pointer"
               aria-label="Close bag drawer"
             >
               <X size={19} strokeWidth={1.5} />
             </button>
           </div>
 
+          {/* Free Shipping Progress Strip */}
+          {cart.length > 0 && (
+            <div className="bg-[#F8F9FA] px-6 py-2.5 border-b border-[#E5E7EB] flex items-center justify-between text-xs">
+              <span className="text-[#059669] font-medium flex items-center gap-1.5">
+                ✓ Free Express Delivery Unlocked
+              </span>
+              <span className="text-[#71717A] text-[11px]">All Pincodes in India</span>
+            </div>
+          )}
+
           {/* Bag Items Content */}
           <div className="flex-1 overflow-y-auto px-6 py-6 divide-y divide-[#F0F0F0]">
             {cart.length === 0 ? (
               <div className="h-full flex flex-col items-center justify-center text-center py-16">
-                <div className="w-12 h-12 rounded-full border border-[#E5E5E5] flex items-center justify-center mb-4 text-[#777777]">
+                <div className="w-12 h-12 rounded-full border border-[#E5E7EB] flex items-center justify-center mb-4 text-[#71717A]">
                   <X size={18} />
                 </div>
-                <h3 className="text-lg font-serif text-[#111111] mb-2">
+                <h3 className="text-xl font-light tracking-tight text-[#0A0A0A] mb-2">
                   Your shopping bag is empty
                 </h3>
-                <p className="text-xs text-[#777777] max-w-xs mb-8">
-                  Explore our curated seasonal loungewear pieces crafted from Mongolian cashmere and pure silk.
+                <p className="text-xs text-[#71717A] max-w-xs mb-8 leading-relaxed font-light">
+                  Explore our everyday heavyweight tees, hoodies, and relaxed casual trousers.
                 </p>
                 <button
                   onClick={() => {
                     setIsBagOpen(false);
                     navigate('collection');
                   }}
-                  className="bg-[#111111] text-white text-xs uppercase tracking-[0.18em] font-medium px-8 py-3.5 hover:bg-[#333333] transition-colors"
+                  className="bg-[#0A0A0A] text-white text-xs uppercase tracking-[0.18em] font-medium px-8 py-3.5 hover:bg-[#27272A] transition-colors cursor-pointer"
                 >
                   Explore Collection
                 </button>

@@ -1,4 +1,4 @@
-export type ProductSize = 'XS' | 'S' | 'M' | 'L' | 'XL' | 'XXL' | '3XL' | '4XL' | '5XL' | '6XL';
+export type ProductSize = 'XS' | 'S' | 'M' | 'L' | 'XL' | 'XXL' | '3XL' | '4XL' | '5XL' | '6XL' | 'One Size';
 
 export interface ProductColor {
   name: string;
@@ -16,8 +16,8 @@ export interface SensoryProfile {
 export interface Product {
   id: string;
   name: string;
-  category: 'loungewear' | 'accessories';
-  subcategory: 'robes' | 'trousers' | 'knitwear' | 'sets' | 'sleepwear' | 'accessories';
+  category: 'apparel' | 'loungewear' | 'accessories';
+  subcategory: 'tees' | 'hoodies' | 'trousers' | 'sets' | 'robes' | 'knitwear' | 'sleepwear' | 'accessories' | 'dresses' | 'jackets' | 'tops';
   price: number;
   description: string;
   composition: string;

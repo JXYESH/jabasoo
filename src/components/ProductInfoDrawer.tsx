@@ -86,7 +86,7 @@ export const ProductInfoDrawer: React.FC = () => {
               <p className="text-[10px] tracking-[0.2em] uppercase text-[#777777] font-medium">
                 PRODUCT INFORMATION
               </p>
-              <h2 className="text-xl font-serif text-[#111111]">
+              <h2 className="text-xl font-light tracking-tight text-[#0A0A0A]">
                 {infoDrawer.type === 'details' && 'Garment Details & Construction'}
                 {infoDrawer.type === 'size-fit' && 'Size & Fit Analysis'}
                 {infoDrawer.type === 'certificates' && 'Certificates & Traceability'}

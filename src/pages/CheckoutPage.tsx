@@ -7,25 +7,25 @@ import { ShivaLingamLogo } from '../components/ShivaLingamLogo';
 export const CheckoutPage: React.FC = () => {
   const { cart, subtotal, placeOrder, navigate } = useStore();
 
-  // Form states
-  const [email, setEmail] = useState('alexandra.vance@atelier-velene.com');
-  const [phone, setPhone] = useState('+1 (555) 349-8201');
-  const [name, setName] = useState('Alexandra Vance');
-  const [street, setStreet] = useState('742 Evergreen Terrace');
-  const [apartment, setApartment] = useState('Apt 4B');
-  const [city, setCity] = useState('New York');
-  const [state, setState] = useState('NY');
-  const [pinCode, setPinCode] = useState('10012');
-  const [instructions, setInstructions] = useState('Leave with concierge if unavailable.');
+  // Form states with Indian defaults
+  const [email, setEmail] = useState('aanya.sharma@gmail.com');
+  const [phone, setPhone] = useState('+91 98450 12890');
+  const [name, setName] = useState('Aanya Sharma');
+  const [street, setStreet] = useState('14 The Courtyard, 12th Main Road, Indiranagar');
+  const [apartment, setApartment] = useState('Flat 302');
+  const [city, setCity] = useState('Bengaluru');
+  const [state, setState] = useState('Karnataka');
+  const [pinCode, setPinCode] = useState('560038');
+  const [instructions, setInstructions] = useState('Please ring the bell at door.');
 
   // Delivery method
   const [deliveryMethod, setDeliveryMethod] = useState<'express' | 'overnight'>('express');
 
   // Payment method: UPI, Credit/debit cards, Net banking, Cash on delivery
-  const [paymentMethod, setPaymentMethod] = useState<'card' | 'upi' | 'netbanking' | 'cod'>('card');
+  const [paymentMethod, setPaymentMethod] = useState<'card' | 'upi' | 'netbanking' | 'cod'>('upi');
 
   // Simulated inputs
-  const [upiId, setUpiId] = useState('alexandra@okaxis');
+  const [upiId, setUpiId] = useState('aanya@okaxis');
   const [cardNumber, setCardNumber] = useState('•••• •••• •••• 4022');
   const [cardExpiry, setCardExpiry] = useState('12/28');
   const [cardCvv, setCardCvv] = useState('•••');
@@ -37,13 +37,13 @@ export const CheckoutPage: React.FC = () => {
   if (cart.length === 0) {
     return (
       <div className="max-w-[1440px] mx-auto px-6 py-28 text-center">
-        <h2 className="text-2xl font-serif text-[#111111] mb-2">Your shopping bag is currently empty</h2>
-        <p className="text-xs text-[#777777] mb-6">Add pieces from the collection before entering checkout.</p>
+        <h2 className="text-2xl font-light text-[#0A0A0A] mb-2 tracking-tight">Your shopping bag is empty</h2>
+        <p className="text-xs text-[#71717A] mb-6 font-light">Add pieces from the collection before proceeding to checkout.</p>
         <button
           onClick={() => navigate('collection')}
-          className="bg-[#111111] text-white text-xs uppercase tracking-[0.16em] px-8 py-3.5"
+          className="bg-[#0A0A0A] text-white text-xs uppercase tracking-[0.18em] px-8 py-3.5 hover:bg-[#27272A] transition-colors cursor-pointer"
         >
-          Explore Loungewear
+          Explore Collection
         </button>
       </div>
     );
@@ -131,19 +131,19 @@ export const CheckoutPage: React.FC = () => {
                 type="button"
                 onClick={() => {
                   placeOrder({
-                    name: 'Alexandra Vance',
-                    email: 'alexandra.vance@jabasoo.com',
-                    phone: '+1 (555) 349-8201',
-                    street: '742 Evergreen Terrace, Apt 4B',
-                    city: 'New York',
-                    state: 'NY',
-                    pinCode: '10012',
-                    paymentMethod: 'Instant 1-Click Express (Visa ending 4022)',
+                    name: 'Aanya Sharma',
+                    email: 'aanya.sharma@gmail.com',
+                    phone: '+91 98450 12890',
+                    street: '14 The Courtyard, 12th Main Road, Indiranagar',
+                    city: 'Bengaluru',
+                    state: 'Karnataka',
+                    pinCode: '560038',
+                    paymentMethod: 'Instant 1-Click Express (UPI aanya@okaxis)',
                   });
                 }}
-                className="bg-white text-[#111111] px-8 py-4 text-xs uppercase tracking-[0.2em] font-medium hover:bg-[#FAF9F5] transition-colors shrink-0 shadow-lg flex items-center gap-2"
+                className="bg-white text-[#0A0A0A] px-8 py-4 text-xs uppercase tracking-[0.2em] font-medium hover:bg-[#F4F4F5] transition-colors shrink-0 shadow-lg flex items-center gap-2 cursor-pointer"
               >
-                <span>⚡ Instant 1-Click Order</span>
+                <span>Instant 1-Click Order</span>
               </button>
             </div>
 
@@ -549,7 +549,7 @@ export const CheckoutPage: React.FC = () => {
                 </div>
                 <div className="border-t border-[#E5E5E5] pt-3 flex justify-between items-baseline text-sm font-semibold text-[#111111]">
                   <span>Total</span>
-                  <span className="text-lg tabular-nums font-serif">₹{grandTotal.toLocaleString('en-IN')}</span>
+                  <span className="text-lg tabular-nums font-medium text-[#0A0A0A]">₹{grandTotal.toLocaleString('en-IN')}</span>
                 </div>
               </div>
 

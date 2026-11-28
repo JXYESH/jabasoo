@@ -112,80 +112,80 @@ export const HomePage: React.FC = () => {
 
   const atmos = getAtmosphereStyles();
 
-  // Natural fibers data with price justification
+  // Everyday breathable Indian cottons and fleeces
   const fabrics = {
     cashmere: {
-      name: '100% Grade-A Mongolian Cashmere',
-      spec: '15.2 Micron Fineness · 12-Gauge Knit',
-      origin: 'Inner Mongolia Highlands',
-      whyPriced: 'Combed strictly by hand from free-roaming nomadic herds during spring moult. Only the finest 15.2-micron underfleece fibers (>36mm length) are spun, preventing pilling and ensuring thermal resilience for decades.',
-      image: '/src/assets/images/loungewear_cashmere_macro_1793620651967.jpg',
+      name: '240 GSM Heavy Combed Cotton',
+      spec: 'Pre-Shrunk Bio-Washed Ring-Spun Knit',
+      origin: 'Coimbatore & Tirupur, Tamil Nadu',
+      whyPriced: 'High-density compact cotton jersey that holds its boxy structure and never shrinks or loses color after repeat machine washing. Thick anti-sag ribbed neckband built for daily wear.',
+      image: '/src/assets/images/indian_cotton_fabric_macro_1794202278252.jpg',
     },
     silk: {
-      name: '22-Momme Sand-Washed Mulberry Silk',
-      spec: 'Grade 6A Raw Silk · Enzymatic Pumice Wash',
-      origin: 'Hangzhou River Basin',
-      whyPriced: 'Heavy 22-momme density provides a fluid, liquid drape that never clings or builds static. Sand-washing breaks down surface tension into a matte suede touch that stays cool to the touch all night.',
-      image: '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg',
+      name: '360 GSM Loopback French Terry',
+      spec: '100% Breathable Cotton · All-Season Comfort',
+      origin: 'Tirupur, Tamil Nadu',
+      whyPriced: 'Plush unbrushed cotton loop interior creates cozy micro-pockets of air for effortless insulation without overheating. Ideal for air-conditioned spaces, travel, and cool Indian evenings.',
+      image: '/src/assets/images/indian_everyday_hoodie_1794202262940.jpg',
     },
     waffle: {
-      name: '380 GSM Organic Aegean Waffle',
-      spec: 'Long-Staple Combed Cotton · Deep Micro-Thermal Grid',
-      origin: 'Aegean Coastal Valley',
-      whyPriced: 'Architectural honeycomb knit structure creates insulating micro-air chambers for effortless breathability. Never loses shape or softness through daily wash cycles.',
-      image: '/src/assets/images/loungewear_cotton_terry_lounge_1793620651698.jpg',
+      name: 'Cotton Stretch Twill',
+      spec: '230 GSM Flex Weave · Enzyme Washed',
+      origin: 'Surat & Ahmedabad, Gujarat',
+      whyPriced: 'Durable cotton twill blended with 2% elastane for complete freedom of movement. Finished with garment enzyme washing for an instant soft broken-in feel from the very first day.',
+      image: '/src/assets/images/indian_relaxed_cotton_trousers_1794202263218.jpg',
     }
   };
 
   const currentFabricData = fabrics[activeFabric];
 
-  // Minimal timeline phases
+  // Minimal timeline phases with affordable everyday Indian wear
   const timelinePhases = [
     {
       id: 'morning',
       title: 'Morning',
       theme: 'dawn',
-      desc: 'Crisp daylight loungewear in breathable organic waffle and fine-gauge cashmere robes.',
-      image: '/src/assets/images/loungewear_hero_morning_1793620652458.jpg',
-      pieces: PRODUCTS.filter(p => p.ritual === 'morning' || p.subcategory === 'robes').slice(0, 2)
+      desc: 'Boxy heavyweight cotton t-shirts and relaxed straight-leg casual trousers for college or work.',
+      image: '/src/assets/images/indian_oversized_heavy_tee_1794202262499.jpg',
+      pieces: PRODUCTS.filter(p => p.subcategory === 'tees' || p.subcategory === 'trousers').slice(0, 2)
     },
     {
       id: 'evening',
       title: 'Evening',
       theme: 'twilight',
-      desc: 'Relaxed fluid drape in sand-washed silk and wide-leg ribbed modal trousers.',
-      image: '/src/assets/images/loungewear_cotton_terry_lounge_1793620651698.jpg',
-      pieces: PRODUCTS.filter(p => p.ritual === 'leisure' || p.subcategory === 'trousers' || p.subcategory === 'knitwear').slice(0, 2)
+      desc: 'Slouchy French terry hoodies and cozy fleece half-zips for coffee runs and evening hangouts.',
+      image: '/src/assets/images/indian_everyday_hoodie_1794202262940.jpg',
+      pieces: PRODUCTS.filter(p => p.subcategory === 'hoodies').slice(0, 2)
     },
     {
       id: 'night',
       title: 'Night',
       theme: 'midnight',
-      desc: 'Zero-friction rest in pure 22-momme mulberry silk sleepwear and wraps.',
-      image: '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg',
-      pieces: PRODUCTS.filter(p => p.ritual === 'evening' || p.subcategory === 'sleepwear').slice(0, 2)
+      desc: 'Breezy printed mulmul co-ords and easy drawstring lounge pants for unwinding at home.',
+      image: '/src/assets/images/indian_mulmul_coord_set_1794201738290.jpg',
+      pieces: PRODUCTS.filter(p => p.subcategory === 'sets' || p.subcategory === 'dresses').slice(0, 2)
     }
   ];
 
   const activePhaseIndex = timelineProgress < 0.33 ? 0 : timelineProgress < 0.66 ? 1 : 2;
 
-  // Atelier promises
+  // Everyday value promises
   const promises = [
     {
-      title: 'Zero Synthetic Blends',
-      detail: 'Pure natural fibers only. Never diluted with polyester, nylon, or microplastics.'
+      title: 'Fair Honest Pricing',
+      detail: 'Quality heavyweight essentials under ₹1,999 without unreasonable retail markups.'
     },
     {
-      title: 'Direct Atelier Value',
-      detail: 'Small-batch craft without the traditional 8x luxury retail wholesale markups.'
+      title: '100% Pure Indian Cotton',
+      detail: 'Sourced directly from certified Indian spinning mills for reliable all-day breathability.'
     },
     {
-      title: 'Ethical Highland Sourcing',
-      detail: 'Certified humane spring combing and fair, direct wages for nomadic herder families.'
+      title: 'Anti-Shrink & Pre-Washed',
+      detail: 'Enzyme bio-washed to prevent collar sagging, fading, or shrinking after machine wash.'
     },
     {
-      title: 'Complimentary Lifetime Care',
-      detail: 'Free atelier mending and dedicated care guidance so your garments endure for decades.'
+      title: 'Hassle-Free Easy Returns',
+      detail: '7-day doorstep exchange and return policy across every Indian pincode.'
     }
   ];
 
@@ -196,9 +196,9 @@ export const HomePage: React.FC = () => {
       {/* ========================================================= */}
       <section className="relative w-full h-[88vh] md:h-[92vh] flex items-end overflow-hidden bg-[#F1F3F5]">
         <img
-          src="/src/assets/images/loungewear_hero_morning_1793620652458.jpg"
-          alt="Jabasoo Cashmere and Silk Loungewear"
-          className="absolute inset-0 w-full h-full object-cover object-[center_32%] transition-transform duration-150 ease-out select-none"
+          src="/src/assets/images/indian_casual_hero_tshirt_hoodie_1794202260553.jpg"
+          alt="Jabasoo Everyday Casual Wear, Tees, Hoodies, Trousers and Loungewear"
+          className="absolute inset-0 w-full h-full object-cover object-[center_35%] transition-transform duration-150 ease-out select-none"
           style={{
             transform: `scale(${imageScale})`,
             transformOrigin: 'center center',
@@ -207,15 +207,15 @@ export const HomePage: React.FC = () => {
           referrerPolicy="no-referrer"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none" />
 
         <div className="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-8 md:px-14 pb-14 md:pb-20 flex flex-col md:flex-row md:items-end justify-between gap-8 text-white">
           <div className="max-w-2xl space-y-4">
             <span className="text-[10px] sm:text-[11px] tracking-[0.3em] uppercase font-light text-white/80 block">
-              Pure Cashmere &bull; Washed Silk
+              Tees &bull; Hoodies &bull; Trousers &bull; Loungewear
             </span>
             <h1 className="text-3xl sm:text-5xl md:text-6xl font-light tracking-tight text-white leading-[1.08] text-balance">
-              Silhouettes For Quiet Living.
+              Everyday Wear for Easy Living.
             </h1>
           </div>
 
@@ -224,7 +224,7 @@ export const HomePage: React.FC = () => {
               onClick={() => navigate('collection')}
               className="inline-flex items-center gap-3 bg-white text-[#0A0A0A] hover:bg-white/90 text-xs uppercase tracking-[0.22em] font-medium px-8 py-4 transition-all shadow-md cursor-pointer"
             >
-              <span>Explore Collection</span>
+              <span>Shop Essentials</span>
               <ArrowRight size={14} />
             </button>
           </div>

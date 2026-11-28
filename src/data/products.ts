@@ -4,452 +4,400 @@ export const ALL_SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL', '5XL',
 
 export const PRODUCTS: Product[] = [
   {
-    id: 'vel-robe-01',
-    name: 'The Cocoon Cashmere Robe',
-    category: 'loungewear',
-    subcategory: 'robes',
-    price: 38500,
-    description: 'An architectural silhouette cut from two-ply Grade-A Mongolian cashmere. Engineered with a dropped shoulder, fluid lapel, and a substantial self-fabric sash for effortless draped warmth.',
-    composition: '100% Grade-A Mongolian Cashmere (12-gauge)',
-    fitInfo: 'Relaxed, fluid fit. Designed to fall mid-calf with generous volume. Model is 178cm / 5\'10" wearing size S.',
+    id: 'jab-tee-01',
+    name: 'Heavyweight Boxy Drop-Shoulder Tee',
+    category: 'apparel',
+    subcategory: 'tees',
+    price: 999,
+    description: 'An everyday essential crafted from 240 GSM dense combed organic cotton. Features a relaxed boxy cut, ribbed crewneck collar, and durable double-needle stitching designed to hold its shape wash after wash.',
+    composition: '100% Combed Compact Cotton (240 GSM Heavyweight)',
+    fitInfo: 'Relaxed boxy fit with dropped shoulders. True to size for a relaxed drape; size down for a standard fit.',
     details: [
-      'Unlined construction with French seam interior finishing',
-      'Shawl collar with extended fold-back rib lapels',
-      'Deep inset side pockets seamlessly integrated into vertical seam',
-      'Removable wide sash belt with clean tailored loops',
-      'Dry clean or hand wash cold with specialty wool shampoo'
+      '240 GSM super-combed bio-washed breathable cotton',
+      'Thick 1.25" Lycra ribbed collar that will never sag',
+      'Pre-shrunk fabric to prevent shrinking after wash',
+      'Zero itchy tags with heat-pressed neck labeling'
     ],
     certificates: [
-      'Responsible Cashmere Standard (RCS) Certified',
-      'OEKO-TEX® Standard 100 tested for harmful substances',
-      'Sustainably sourced from free-roaming nomadic pastoralists in Inner Mongolia'
+      'OEKO-TEX® Standard 100 Certified Non-Toxic Dyes',
+      'Better Cotton Initiative (BCI) Sourced in India'
     ],
     care: [
-      'Store folded with cedar blocks, never hang',
-      'Pill comb recommended after first three wears',
-      'Steam gently on low heat to refresh between wears'
+      'Machine wash cold with similar colors',
+      'Tumble dry low or air dry in shade',
+      'Do not iron directly on inner label'
     ],
     sensoryProfile: {
-      warmth: 'Warm & Thermo-Regulating',
-      skinFeel: 'Sumptuous Lofty Cashmere',
-      weightGsm: '420 GSM (2-Ply)',
-      fitDrape: 'Voluminous Cocoon Drape'
+      warmth: 'Breathable All-Season Cotton',
+      skinFeel: 'Substantial, Soft & Crisp Cotton Hand',
+      weightGsm: '240 GSM Heavyweight Knit',
+      fitDrape: 'Modern Boxy Fall'
     },
-    pairingProductId: 'vel-trouser-02',
+    pairingProductId: 'jab-trouser-03',
     ritual: 'morning',
     colors: [
       {
-        name: 'Bone Ivory',
-        hex: '#F3EFEA',
+        name: 'Washed Charcoal',
+        hex: '#373A3E',
         images: [
-          '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg',
-          '/src/assets/images/loungewear_cashmere_macro_1793620651967.jpg',
-          '/src/assets/images/loungewear_hero_morning_1793620652458.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
+          '/src/assets/images/indian_oversized_heavy_tee_1794202262499.jpg',
+          '/src/assets/images/indian_cotton_fabric_macro_1794202278252.jpg',
+          '/src/assets/images/indian_casual_hero_tshirt_hoodie_1794202260553.jpg'
         ]
       },
       {
-        name: 'Heather Charcoal',
-        hex: '#3B3B3B',
+        name: 'Ecru Chalk',
+        hex: '#EBE7DF',
         images: [
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg',
-          '/src/assets/images/loungewear_cashmere_macro_1793620651967.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
-        ]
-      },
-      {
-        name: 'Pure Onyx',
-        hex: '#141414',
-        images: [
-          '/src/assets/images/editorial_collection_banner_1793612597372.jpg',
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
+          '/src/assets/images/indian_casual_hero_tshirt_hoodie_1794202260553.jpg',
+          '/src/assets/images/indian_cotton_fabric_macro_1794202278252.jpg'
         ]
       }
     ],
     availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'],
     isNew: true,
-    popularity: 98,
+    popularity: 99,
     inStock: true
   },
   {
-    id: 'vel-trouser-02',
-    name: 'Wide-Leg Ribbed Silk Lounge Trouser',
-    category: 'loungewear',
-    subcategory: 'trousers',
-    price: 24000,
-    description: 'Crafted with a weighted mulberry silk and fine wool blend. Featuring an elongated wide-leg silhouette that pools gracefully over footwear, with an encased soft elastic waistband.',
-    composition: '65% Mulberry Silk, 35% Merino Wool',
-    fitInfo: 'High-rise with a fluid, straight wide-leg fall. Floor-length inseam. If between sizes, choose your normal waist size.',
+    id: 'jab-hoodie-02',
+    name: 'French Terry Everyday Slouchy Hoodie',
+    category: 'apparel',
+    subcategory: 'hoodies',
+    price: 1899,
+    description: 'The definitive daily hoodie built from 360 GSM loopback French terry cotton. Boasts a roomy double-layer hood, deep kangaroo pocket, and relaxed slouchy arms for effortless layering across AC offices and cool evenings.',
+    composition: '100% Loopback French Terry Cotton (360 GSM)',
+    fitInfo: 'Slightly oversized streetwear silhouette. Generous torso ease with ribbed cuffs and hem.',
     details: [
-      'Encased non-pinching elasticized waistband with interior drawstring',
-      'Continuous vertical rib stitch creates elongating drape',
-      'Discreet side slash pockets with reinforced bar-tacking',
-      'Zero-twist yarn for ultra-smooth skin contact'
+      '360 GSM loopback interior creates soft air insulation without overheating',
+      'Clean double-layered hood without dangling drawstrings for a sleek look',
+      'Reinforced bar-tacked kangaroo pocket with subtle side stitching',
+      'Heavy 2x2 ribbing on cuffs and bottom band'
     ],
     certificates: [
-      'GOTS (Global Organic Textile Standard) Certified Silk',
-      'Standard 100 by OEKO-TEX®'
+      'GOTS Certified Organic Indian Cotton',
+      'AZO-Free Low-Impact Garment Dyes'
     ],
     care: [
-      'Dry clean recommended or gentle silk hand wash in cold water',
-      'Lay flat on towel to dry in shade'
+      'Machine wash cold on gentle cycle',
+      'Dry flat or tumble dry low'
     ],
     sensoryProfile: {
-      warmth: 'Breathable Seasonless',
-      skinFeel: 'Liquid Smooth with Textured Rib',
-      weightGsm: '310 GSM Silk-Merino',
-      fitDrape: 'Floor-Length Fluid Column'
+      warmth: 'Comforting Medium Warmth',
+      skinFeel: 'Buttery Smooth Outer with Looped Breathable Interior',
+      weightGsm: '360 GSM Loopback Terry',
+      fitDrape: 'Cozy Slouchy Silhouette'
     },
-    pairingProductId: 'vel-robe-01',
+    pairingProductId: 'jab-trouser-03',
     ritual: 'evening',
     colors: [
       {
-        name: 'Bone Ivory',
-        hex: '#F3EFEA',
+        name: 'Heather Oatmeal',
+        hex: '#E0DDD5',
         images: [
-          '/src/assets/images/loungewear_hero_morning_1793620652458.jpg',
-          '/src/assets/images/loungewear_cashmere_macro_1793620651967.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
+          '/src/assets/images/indian_everyday_hoodie_1794202262940.jpg',
+          '/src/assets/images/indian_cotton_fabric_macro_1794202278252.jpg'
         ]
       },
       {
-        name: 'Heather Charcoal',
-        hex: '#3B3B3B',
+        name: 'Washed Black',
+        hex: '#1E1E1E',
         images: [
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
+          '/src/assets/images/indian_oversized_heavy_tee_1794202262499.jpg',
+          '/src/assets/images/indian_everyday_hoodie_1794202262940.jpg'
+        ]
+      }
+    ],
+    availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'],
+    isNew: true,
+    popularity: 97,
+    inStock: true
+  },
+  {
+    id: 'jab-trouser-03',
+    name: 'Everyday Relaxed Twill Casual Trousers',
+    category: 'apparel',
+    subcategory: 'trousers',
+    price: 1599,
+    description: 'High-waisted relaxed straight-leg casual trousers made with breathable cotton twill. Designed with an elasticated back waistband, front zip fly, and deep utility pockets to transition from work-from-home to casual outings.',
+    composition: '98% Indian Combed Cotton Twill, 2% Elastane for all-day flex',
+    fitInfo: 'High-rise waist with relaxed straight legs. Ankle length with clean cuffs.',
+    details: [
+      'Hybrid waistband: clean flat front with stretch elastic at back for zero gap',
+      'Deep functional side pockets that securely hold large smartphones',
+      'Reinforced belt loops and brass YKK zip closure',
+      'Garment enzyme washed for broken-in softness from day one'
+    ],
+    certificates: [
+      'Better Cotton Initiative (BCI)',
+      'OEKO-TEX® Tested for Skin Safety'
+    ],
+    care: [
+      'Machine wash cold with like colors',
+      'Warm iron if needed'
+    ],
+    sensoryProfile: {
+      warmth: 'All-Day Breathable',
+      skinFeel: 'Sturdy Twill with Peach-Soft Finish',
+      weightGsm: '230 GSM Stretch Twill',
+      fitDrape: 'Structured Straight Fall'
+    },
+    pairingProductId: 'jab-tee-01',
+    ritual: 'morning',
+    colors: [
+      {
+        name: 'Olive Drab',
+        hex: '#5E664F',
+        images: [
+          '/src/assets/images/indian_relaxed_cotton_trousers_1794202263218.jpg',
+          '/src/assets/images/indian_casual_hero_tshirt_hoodie_1794202260553.jpg'
         ]
       },
       {
-        name: 'Pure Onyx',
-        hex: '#141414',
+        name: 'Raw Ecru',
+        hex: '#E7E2D6',
         images: [
-          '/src/assets/images/editorial_collection_banner_1793612597372.jpg',
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg'
+          '/src/assets/images/indian_lounge_trousers_1794201756288.jpg',
+          '/src/assets/images/indian_relaxed_cotton_trousers_1794202263218.jpg'
         ]
       }
     ],
     availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL', '5XL', '6XL'],
     isNew: true,
-    popularity: 94,
+    popularity: 98,
     inStock: true
   },
   {
-    id: 'vel-knit-03',
-    name: 'Fine-Gauge Cashmere Turtleneck',
-    category: 'loungewear',
-    subcategory: 'knitwear',
-    price: 29500,
-    description: 'An understated luxury staple. Spun from ultra-fine 16-gauge cashmere with an unconstricted soft funnel collar and minimalist micro-rib cuffs.',
-    composition: '100% Grade-A Mongolian Cashmere (16-gauge featherweight)',
-    fitInfo: 'True to size with gentle ease through the torso. Model is 176cm wearing size S.',
+    id: 'jab-sweatshirt-04',
+    name: 'Cozy Half-Zip Fleece Pullover',
+    category: 'apparel',
+    subcategory: 'hoodies',
+    price: 1799,
+    description: 'A versatile casual pullover with a stand-up collar and an antique brass half zipper. Crafted from plush micro-fleece cotton blend that delivers cloud-like warmth for everyday commutes, chilly airports, and rainy Bangalore days.',
+    composition: '80% Premium Cotton, 20% Brushed Micro-Fleece (320 GSM)',
+    fitInfo: 'Relaxed slouchy drape. Drops slightly past waist for cozy ease.',
     details: [
-      'Seamless tubular knit collar that stands gently without slouching',
-      'Subtle raglan shoulder shaping for fluid movement',
-      'Extended sleeve cuff designed to rest over knuckles'
+      'Smooth antique brass half-zip with fabric chin guard',
+      'Elasticized comfort cuffs and hem band',
+      'Deep side seam welt pockets for keeping hands warm',
+      'Anti-pill treated fleece interior'
     ],
     certificates: [
-      'Responsible Cashmere Standard (RCS)',
-      'OEKO-TEX® Standard 100'
+      'OEKO-TEX® Standard 100 Certified',
+      'Ethically Manufactured in Tirupur, Tamil Nadu'
     ],
     care: [
-      'Hand wash cold with wool wash',
-      'Never wring; press water out gently with clean white towel'
+      'Turn inside out before washing',
+      'Machine wash gentle in cold water',
+      'Air dry flat'
     ],
     sensoryProfile: {
-      warmth: 'Lightweight Insulation',
-      skinFeel: 'Second-Skin Featherweight Softness',
-      weightGsm: '190 GSM (16-Gauge)',
-      fitDrape: 'Gentle Unstructured Ease'
+      warmth: 'Plush Insulating Warmth',
+      skinFeel: 'Ultra-Soft Brushed Fleece',
+      weightGsm: '320 GSM Cotton-Fleece',
+      fitDrape: 'Relaxed Boxy Pullover'
     },
-    pairingProductId: 'vel-trouser-02',
-    ritual: 'leisure',
+    pairingProductId: 'jab-trouser-03',
+    ritual: 'evening',
     colors: [
       {
-        name: 'Bone Ivory',
-        hex: '#F3EFEA',
+        name: 'Pine Green',
+        hex: '#2E4C38',
         images: [
-          '/src/assets/images/loungewear_hero_morning_1793620652458.jpg',
-          '/src/assets/images/loungewear_cashmere_macro_1793620651967.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
+          '/src/assets/images/indian_zip_up_fleece_jacket_1794202263203.jpg',
+          '/src/assets/images/indian_cotton_fabric_macro_1794202278252.jpg'
         ]
       },
       {
-        name: 'Heather Charcoal',
-        hex: '#3B3B3B',
+        name: 'Heather Grey',
+        hex: '#9DA1A6',
         images: [
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
+          '/src/assets/images/indian_zip_up_fleece_jacket_1794202263203.jpg'
         ]
       }
     ],
     availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL'],
-    popularity: 91,
+    popularity: 95,
     inStock: true
   },
   {
-    id: 'vel-kimono-04',
-    name: 'The Structured Milanese Lounge Kimono',
+    id: 'jab-kurta-05',
+    name: 'Casual Khadi Cotton Short Kurta Tunic',
     category: 'loungewear',
-    subcategory: 'robes',
-    price: 46000,
-    description: 'Inspired by Japanese loungewear tailoring, finished with heavy Milanese stitch bands along the placket and cuffs. Balanced structure meets tactile softness.',
-    composition: '70% Organic Mercerized Cotton, 30% Mulberry Silk',
-    fitInfo: 'Oversized boxy profile with wide kimono sleeves. Meant to be worn loose or cinched.',
+    subcategory: 'sets',
+    price: 1299,
+    description: 'An easy breezy daytime short kurta made from hand-spun breathable Indian Khadi cotton. Features an unrestrictive split neck and roomy sleeves, great for pairing over denim or lounge trousers.',
+    composition: '100% Hand-Spun Desi Khadi Cotton',
+    fitInfo: 'Easy straight silhouette with side walking vents. Hits mid-thigh.',
     details: [
-      'Heavy double-knit Milanese placket collar',
-      'Wide cut kimono sleeve with deep hems',
-      'Structured side slits for mobility when seated',
-      'Concealed internal tie for secure front closure'
+      'Natural textured slub weave allows instant air circulation',
+      'Concealed double side pockets',
+      'Mother-of-pearl buttons on collar slit',
+      'Pre-washed with organic soapnuts'
     ],
     certificates: [
-      'GOTS Certified Organic Cotton',
-      'European Eco-Management and Audit Scheme (EMAS)'
+      'Khadi & Village Industries Commission (KVIC) Certified',
+      'Handloom Mark India'
     ],
     care: [
-      'Delicate machine wash in garment mesh bag',
-      'Dry flat in shade'
+      'Machine wash cold gentle cycle',
+      'Dry in shade'
     ],
     sensoryProfile: {
-      warmth: 'Midweight Structured Comfort',
-      skinFeel: 'Silky Soft with Crisp Stability',
-      weightGsm: '360 GSM Mercerized Double-Knit',
-      fitDrape: 'Architectural Boxy Drape'
+      warmth: 'Lightweight & Summer-Ready',
+      skinFeel: 'Natural Slub Texture that softens with use',
+      weightGsm: '170 GSM Pure Khadi',
+      fitDrape: 'Breezy Straight Tunic'
     },
-    pairingProductId: 'vel-trouser-02',
+    pairingProductId: 'jab-trouser-03',
     ritual: 'morning',
     colors: [
       {
-        name: 'Pure Onyx',
-        hex: '#141414',
+        name: 'Natural Ecru',
+        hex: '#EFECE6',
         images: [
-          '/src/assets/images/editorial_collection_banner_1793612597372.jpg',
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg'
+          '/src/assets/images/indian_cotton_kurta_lounge_1794201737226.jpg',
+          '/src/assets/images/indian_handloom_fabric_macro_1794201740002.jpg'
         ]
-      },
+      }
+    ],
+    availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'],
+    popularity: 93,
+    inStock: true
+  },
+  {
+    id: 'jab-coord-06',
+    name: 'Relaxed Printed Mulmul Co-Ord Lounge Set',
+    category: 'loungewear',
+    subcategory: 'sets',
+    price: 1699,
+    description: 'Two-piece everyday lounge set crafted from featherlight breathable mulmul cotton. Includes a relaxed camp-collar shirt and easy drawstring lounge trousers for effortless all-day wear.',
+    composition: '100% Fine Mulmul Muslin Cotton',
+    fitInfo: 'Relaxed boxy shirt with wide-leg straight trousers.',
+    details: [
+      'Soft heritage block prints made with non-toxic dyes',
+      'Encased elastic waistband with functional drawcord',
+      'Ultralight zero-cling feel for warm weather',
+      'Two side pockets on trousers'
+    ],
+    certificates: [
+      'Craftmark Certified Artisanal Print Guild',
+      'OEKO-TEX® Safe Dyes'
+    ],
+    care: [
+      'Gentle cold wash with similar colors',
+      'Dry flat in shade'
+    ],
+    sensoryProfile: {
+      warmth: 'Cool & Airy',
+      skinFeel: 'Gossamer Muslin Softness',
+      weightGsm: '135 GSM Featherweight Mulmul',
+      fitDrape: 'Fluid Relaxed Column'
+    },
+    pairingProductId: 'jab-tee-01',
+    ritual: 'rest',
+    colors: [
       {
-        name: 'Bone Ivory',
-        hex: '#F3EFEA',
+        name: 'Muted Earth Prints',
+        hex: '#8D7B68',
         images: [
-          '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg',
-          '/src/assets/images/loungewear_cashmere_macro_1793620651967.jpg'
+          '/src/assets/images/indian_mulmul_coord_set_1794201738290.jpg',
+          '/src/assets/images/indian_handloom_fabric_macro_1794201740002.jpg'
         ]
       }
     ],
     availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL', '5XL'],
-    popularity: 88,
-    inStock: true
-  },
-  {
-    id: 'vel-shirt-05',
-    name: 'Mulberry Silk Pajama Shirt',
-    category: 'loungewear',
-    subcategory: 'sleepwear',
-    price: 21500,
-    description: 'Cut from 22-momme sand-washed mulberry silk with a velvety matte luster. Finished with genuine mother-of-pearl buttons and contrast tonal micro-piping.',
-    composition: '100% Sand-Washed Mulberry Silk (22-momme)',
-    fitInfo: 'Relaxed tailored drape. Falls just below the hip. Model wears size S.',
-    details: [
-      'Notched camp collar with clean interior facing',
-      'Australian mother-of-pearl buttons, laser engraved',
-      'Single chest patch pocket with precision border edge',
-      'Clean rounded hem with side vents'
-    ],
-    certificates: [
-      'OEKO-TEX® Standard 100',
-      'Mulberry Silk Traceability Verification'
-    ],
-    care: [
-      'Cool iron inside-out while slightly damp',
-      'Professional dry clean or gentle hand wash'
-    ],
-    sensoryProfile: {
-      warmth: 'Cooling & Breathable',
-      skinFeel: 'Velvety Sand-Washed Matte Silk',
-      weightGsm: '22-Momme Heavyweight Silk',
-      fitDrape: 'Fluid Tailored Ease'
-    },
-    pairingProductId: 'vel-pant-06',
-    ritual: 'rest',
-    colors: [
-      {
-        name: 'Pure Onyx',
-        hex: '#141414',
-        images: [
-          '/src/assets/images/editorial_collection_banner_1793612597372.jpg',
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg'
-        ]
-      },
-      {
-        name: 'Bone Ivory',
-        hex: '#F3EFEA',
-        images: [
-          '/src/assets/images/loungewear_cotton_terry_lounge_1793620651698.jpg',
-          '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg'
-        ]
-      }
-    ],
-    availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL', '5XL', '6XL'],
     isNew: true,
     popularity: 96,
     inStock: true
   },
   {
-    id: 'vel-pant-06',
-    name: 'Mulberry Silk Fluid Pant',
+    id: 'jab-pant-07',
+    name: 'Straight-Leg Drawstring Everyday Lounge Pants',
     category: 'loungewear',
-    subcategory: 'sleepwear',
-    price: 19500,
-    description: 'The companion pant to our silk shirt. Cut on the bias for an extraordinary liquid drape that moves effortlessly with every step.',
-    composition: '100% Sand-Washed Mulberry Silk (22-momme)',
-    fitInfo: 'Relaxed straight leg with soft elastic waistband and silk tie cord.',
+    subcategory: 'trousers',
+    price: 1199,
+    description: 'Casual homewear pants tailored from unbleached cotton with an ultra-comfy stretch waistband. Built for weekend lounging, quick grocery runs, or casual travel.',
+    composition: '100% Breathable Indian Combed Cotton (200 GSM)',
+    fitInfo: 'Mid-rise with straight relaxed leg. Full-length inseam.',
     details: [
-      'Elastic waist with custom silk tunnel drawstring',
-      'Concealed in-seam pockets',
-      'Generous 2-inch bottom cuffs with blind hem'
+      'Wide ribbed waistband that sits gently on the hips without marking skin',
+      'Deep slide-in pockets',
+      'Reinforced seam stitching for active daily wear',
+      'Breathable all-weather fabric'
     ],
     certificates: [
-      'OEKO-TEX® Standard 100 Certified',
-      'Closed-Loop Water Dyeing Facility'
+      'BCI Certified Cotton',
+      'Fair Trade Indian Apparel Guild'
     ],
     care: [
-      'Silk cold hand wash or dry clean',
-      'Avoid direct sunlight during drying'
+      'Regular machine wash in cold or normal water',
+      'Tumble dry medium'
     ],
     sensoryProfile: {
-      warmth: 'Cooling & Breathable',
-      skinFeel: 'Liquid Pure Mulberry Silk',
-      weightGsm: '22-Momme Heavyweight Silk',
-      fitDrape: 'Fluid Straight Fall'
+      warmth: 'All-Day Comfy',
+      skinFeel: 'Soft Breathable Cotton',
+      weightGsm: '200 GSM Combed Cotton',
+      fitDrape: 'Relaxed Straight Fit'
     },
-    pairingProductId: 'vel-shirt-05',
-    ritual: 'rest',
-    colors: [
-      {
-        name: 'Pure Onyx',
-        hex: '#141414',
-        images: [
-          '/src/assets/images/editorial_collection_banner_1793612597372.jpg',
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg'
-        ]
-      },
-      {
-        name: 'Bone Ivory',
-        hex: '#F3EFEA',
-        images: [
-          '/src/assets/images/loungewear_cotton_terry_lounge_1793620651698.jpg',
-          '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg'
-        ]
-      }
-    ],
-    availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL'],
-    popularity: 89,
-    inStock: true
-  },
-  {
-    id: 'vel-wrap-07',
-    name: 'Weighted Waffle Lounge Set',
-    category: 'loungewear',
-    subcategory: 'sets',
-    price: 34000,
-    description: 'A tactile two-piece lounge uniform made with deep waffle-honeycomb organic cotton. Pre-washed for a buttery soft drape, thermal retention, and comfortable morning wear.',
-    composition: '100% Organic Waffle Knit Cotton (380 GSM)',
-    fitInfo: 'Relaxed drop-shoulder crewneck with matching tapered rib ankle lounge pant.',
-    details: [
-      'Textured micro-honeycomb thermal weave',
-      'Non-restrictive wide waistband with flat herringbone drawcord',
-      'Reinforced cuffs that retain shape after washing'
-    ],
-    certificates: [
-      'GOTS Certified Organic Cotton',
-      'OEKO-TEX® Standard 100'
-    ],
-    care: [
-      'Machine wash cold on gentle cycle',
-      'Tumble dry low or air dry flat to preserve waffle texture'
-    ],
-    sensoryProfile: {
-      warmth: 'Cozy Morning Warmth',
-      skinFeel: 'Breathable Honeycomb Texture',
-      weightGsm: '380 GSM Organic Cotton',
-      fitDrape: 'Relaxed Modern Uniform'
-    },
-    pairingProductId: 'vel-robe-01',
+    pairingProductId: 'jab-tee-01',
     ritual: 'morning',
     colors: [
       {
-        name: 'Warm Ecru',
-        hex: '#EFECE6',
+        name: 'Kala Ecru',
+        hex: '#E8E3D9',
         images: [
-          '/src/assets/images/loungewear_cotton_terry_lounge_1793620651698.jpg',
-          '/src/assets/images/loungewear_hero_morning_1793620652458.jpg'
+          '/src/assets/images/indian_lounge_trousers_1794201756288.jpg',
+          '/src/assets/images/indian_cotton_fabric_macro_1794202278252.jpg'
         ]
-      },
+      }
+    ],
+    availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'],
+    popularity: 94,
+    inStock: true
+  },
+  {
+    id: 'jab-kaftan-08',
+    name: 'Everyday Breathable Linen Kaftan Dress',
+    category: 'loungewear',
+    subcategory: 'dresses',
+    price: 1499,
+    description: 'A breezy one-and-done kaftan dress woven with lightweight organic linen and cotton blend. Detailed with subtle minimal stitch embroidery along the neckline for casual everyday elegance.',
+    composition: '55% Organic Linen, 45% Cotton',
+    fitInfo: 'Generous, breezy one-piece silhouette with dolman sleeves and walking vents.',
+    details: [
+      'Airy silhouette that provides maximum airflow',
+      'Two concealed side pockets',
+      'V-neck split placket with subtle thread detailing',
+      'Gets softer with every wash'
+    ],
+    certificates: [
+      'OEKO-TEX® Standard 100',
+      'Certified Organic Natural Fibers'
+    ],
+    care: [
+      'Machine wash cold on gentle cycle',
+      'Hang to dry naturally'
+    ],
+    sensoryProfile: {
+      warmth: 'Featherweight & Breathable',
+      skinFeel: 'Airy Linen-Cotton Drape',
+      weightGsm: '190 GSM Natural Loom Blend',
+      fitDrape: 'Free-Flowing Ease'
+    },
+    pairingProductId: 'jab-hoodie-02',
+    ritual: 'leisure',
+    colors: [
       {
-        name: 'Heather Charcoal',
-        hex: '#3B3B3B',
+        name: 'Raw Chalk',
+        hex: '#F4F2EC',
         images: [
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
+          '/src/assets/images/indian_linen_kaftan_lounge_1794201739724.jpg',
+          '/src/assets/images/indian_mulmul_fabric_macro_1794201771293.jpg'
         ]
       }
     ],
     availableSizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL'],
-    isNew: true,
-    popularity: 95,
-    inStock: true
-  },
-  {
-    id: 'vel-acc-08',
-    name: 'Brushed Cashmere Sleep Mask & Slipper Set',
-    category: 'accessories',
-    subcategory: 'accessories',
-    price: 14500,
-    description: 'A quiet luxury pairing. Padded silk-lined sleep mask filled with pure natural silk floss, paired with collapsible knit cashmere slippers with soft suede soles.',
-    composition: 'Outer: 100% Cashmere; Lining: 100% Mulberry Silk; Sole: Italian Calf Suede',
-    fitInfo: 'Mask: Elasticized ruched silk strap. Slippers: S (36-38), M (39-41), L (42-44).',
-    details: [
-      'Zero pressure light-blocking contour',
-      'Silk floss batting prevents delicate eye area creasing',
-      'Supple non-slip calf suede sole with embossed monogram',
-      'Includes travel pouch in matching washed silk'
-    ],
-    certificates: [
-      'Responsible Cashmere Standard',
-      'Leather Working Group (LWG) Gold Rated Suede'
-    ],
-    care: [
-      'Spot clean with gentle damp cloth',
-      'Specialist suede brush for soles'
-    ],
-    sensoryProfile: {
-      warmth: 'Soothing Rest Wrap',
-      skinFeel: 'Padded Silk & Brushed Cashmere',
-      weightGsm: 'Lightweight Travel Essential',
-      fitDrape: 'Contoured Custom Fit'
-    },
-    pairingProductId: 'vel-robe-01',
-    ritual: 'rest',
-    colors: [
-      {
-        name: 'Bone Ivory',
-        hex: '#F3EFEA',
-        images: [
-          '/src/assets/images/loungewear_cashmere_macro_1793620651967.jpg',
-          '/src/assets/images/loungewear_silk_robe_living_1793620652768.jpg'
-        ]
-      },
-      {
-        name: 'Heather Charcoal',
-        hex: '#3B3B3B',
-        images: [
-          '/src/assets/images/editorial_loungewear_story_1793612598318.jpg',
-          '/src/assets/images/editorial_craft_fabric_1793612596395.jpg'
-        ]
-      }
-    ],
-    availableSizes: ['S', 'M', 'L'],
     popularity: 92,
     inStock: true
   }
